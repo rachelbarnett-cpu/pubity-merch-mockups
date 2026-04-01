@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pubity Group — Merch Mockups</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #111;
+    color: #fff;
+    font-family: 'Arial Black', Arial, sans-serif;
+    padding: 40px 24px;
+  }
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 48px;
+    padding-bottom: 24px;
+    border-bottom: 2px solid #F4D200;
+  }
+  .logo-svg { width: 64px; height: 64px; flex-shrink: 0; }
+  .header-text h1 {
+    font-size: 32px;
+    letter-spacing: 3px;
+    color: #F4D200;
+    text-transform: uppercase;
+  }
+  .header-text p {
+    font-size: 13px;
+    color: #aaa;
+    font-family: Arial, sans-serif;
+    letter-spacing: 1px;
+    margin-top: 4px;
+  }
+  .section {
+    margin-bottom: 48px;
+  }
+  .section-title {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #F4D200;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .section-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #333;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    border-color: #F4D200;
+  }
+  .card-visual {
+    background: #000;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .card-logo {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 28px;
+    height: 28px;
+    opacity: 0.9;
+  }
+  .card-info {
+    padding: 14px 16px;
+  }
+  .card-title {
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #fff;
+    margin-bottom: 6px;
+  }
+  .card-desc {
+    font-size: 11px;
+    color: #888;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+  }
+  .card-tag {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    background: #F4D200;
+    color: #000;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-weight: bold;
+  }
+  .cap-shape { position: relative; width: 110px; height: 70px; }
+  .hoodie-shape { width: 90px; }
+  .tshirt-shape { width: 90px; }
+  .football-shape { width: 85px; }
+  .jacket-shape { width: 90px; }
+  .bracelet-shape { width: 80px; }
+  .strap-shape { width: 50px; height: 120px; }
+  .loom-shape { width: 90px; }
+  .airpod-shape { width: 60px; height: 75px; }
+  .badge-shape { width: 75px; }
+  .sweet-shape { width: 70px; height: 90px; }
+  .vinyl-shape { width: 100px; }
+  .candle-shape { width: 55px; height: 100px; }
+  .book-shape { width: 80px; height: 100px; }
+  .bag-shape { width: 95px; height: 75px; }
+  .event-shape { width: 90px; }
+  .yellow { fill: #F4D200; }
+  .black { fill: #000; }
+  .white { fill: #fff; }
+  .darkgrey { fill: #222; }
+  .grey { fill: #555; }
+  .lgrey { fill: #999; }
+  footer {
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid #222;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    color: #555;
+    text-align: center;
+    letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+<div class="header">
+  <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/>
+    <text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text>
+  </svg>
+  <div class="header-text">
+    <h1>Pubity Group — Merch Concepts</h1>
+    <p>VISUAL MOCKUP REFERENCE &nbsp;·&nbsp; SUPPLIER BRIEF COMPANION &nbsp;·&nbsp; 2025</p>
+  </div>
+</div>
+<div class="section">
+  <div class="section-title">Clothing</div>
+  <div class="grid">
+    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="cap-shape" viewBox="0 0 110 70" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="55" cy="62" rx="52" ry="8" fill="#F4D200"/>
+          <path d="M8,60 Q8,20 55,10 Q102,20 102,60 Z" fill="#1a1a1a" stroke="#F4D200" stroke-width="2"/>
+          <line x1="55" y1="10" x2="55" y2="60" stroke="#333" stroke-width="1"/>
+          <circle cx="55" cy="11" r="4" fill="#F4D200"/>
+          <text x="55" y="48" text-anchor="middle" font-family="Arial Black" font-size="22" font-weight="900" fill="#F4D200">P</text>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">Caps</div>
+        <div class="card-desc">6-panel structured cap with embroidered Pubity P shield. Black colourway with yellow stitching.</div>
+        <span class="card-tag">Embroidered Logo</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="hoodie-shape" viewBox="0 0 90 100" xmlns="http://www.w3.org/2000/svg">
+          <path d="M15,35 L10,100 L80,100 L75,35 L65,25 Q50,38 25,25 Z" fill="#1a1a1a" stroke="#F4D200" stroke-width="1.5"/>
+          <path d="M15,35 L25,25 L5,15 L0,45 Z" fill="#1a1a1a" stroke="#F4D200" stroke-width="1.5"/>
+          <path d="M75,35 L65,25 L85,15 L90,45 Z" fill="#1a1a1a" stroke="#F4D200" stroke-width="1.5"/>
+          <path d="M25,25 Q30,5 50,2 Q70,5 65,25 Q55,32 50,38 Q45,32 25,25 Z" fill="#222" stroke="#F4D200" stroke-width="1.5"/>
+          <path d="M28,75 Q45,70 62,75 L60,100 L30,100 Z" fill="#222" stroke="#333" stroke-width="1"/>
+          <text x="45" y="62" text-anchor="middle" font-family="Arial Black" font-size="14" font-weight="900" fill="#F4D200">P</text>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">Hoodies</div>
+        <div class="card-desc">Oversized pullover hoodie. Screen-printed P shield on chest, Pubity across back in bold type.</div>
+        <span class="card-tag">Screen Print</span>
+      </div>
+    </div>    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="tshirt-shape" viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20,25 L10,90 L80,90 L70,25 Z" fill="#F4D200" stroke="#000" stroke-width="1.5"/>
+          <path d="M20,25 L30,10 L0,5 L5,30 Z" fill="#F4D200" stroke="#000" stroke-width="1.5"/>
+          <path d="M70,25 L60,10 L90,5 L85,30 Z" fill="#F4D200" stroke="#000" stroke-width="1.5"/>
+          <path d="M30,10 Q45,20 60,10" fill="none" stroke="#000" stroke-width="1.5"/>
+          <rect x="10" y="48" width="70" height="15" fill="#000"/>
+          <text x="45" y="42" text-anchor="middle" font-family="Arial Black" font-size="14" font-weight="900" fill="#000">P</text>
+          <text x="45" y="61" text-anchor="middle" font-family="Arial Black" font-size="9" fill="#F4D200">PUBITY</text>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">Football Tops</div>
+        <div class="card-desc">Yellow and black colourway football kit. Sublimated print with Pubity branding and sponsor placement.</div>
+        <span class="card-tag">Sublimation</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="jacket-shape" viewBox="0 0 90 95" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20,30 L5,95 L85,95 L70,30 Z" fill="#1a1a1a" stroke="#F4D200" stroke-width="1.5"/>
+          <path d="M20,30 L28,12 L8,15 L10,40 Z" fill="#1a1a1a" stroke="#F4D200" stroke-width="1.5"/>
+          <path d="M70,30 L62,12 L82,15 L80,40 Z" fill="#1a1a1a" stroke="#F4D200" stroke-width="1.5"/>
+          <path d="M28,12 Q45,8 62,12" fill="none" stroke="#F4D200" stroke-width="1"/>
+          <path d="M45,30 L45,70" stroke="#333" stroke-width="1"/>
+          <rect x="35" y="45" width="20" height="12" fill="#222" stroke="#333" stroke-width="0.5"/>
+          <text x="45" y="58" text-anchor="middle" font-family="Arial Black" font-size="12" font-weight="900" fill="#F4D200">P</text>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">Jackets</div>
+        <div class="card-desc">Lightweight bomber / windbreaker jacket. Embroidered logo, zip pockets, contrasting lining option.</div>
+        <span class="card-tag">Embroidered</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Accessories</div>
+  <div class="grid">
+
+    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="bracelet-shape" viewBox="0 0 80 60" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="40" cy="30" r="28" fill="none" stroke="#F4D200" stroke-width="6"/>
+          <circle cx="40" cy="30" r="24" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+          <text x="40" y="37" text-anchor="middle" font-family="Arial Black" font-size="14" font-weight="900" fill="#F4D200">P</text>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">Bracelets</div>
+        <div class="card-desc">Silicone wristband with embossed Pubity P. Available in yellow/black, customizable widths.</div>
+        <span class="card-tag">Embossed</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="strap-shape" viewBox="0 0 50 120" xmlns="http://www.w3.org/2000/svg">
+          <rect x="8" y="10" width="34" height="100" fill="#1a1a1a" stroke="#F4D200" stroke-width="1.5" rx="3"/>
+          <circle cx="25" cy="20" r="5" fill="#F4D200"/>
+          <circle cx="25" cy="100" r="5" fill="#F4D200"/>
+          <text x="25" y="65" text-anchor="middle" font-family="Arial Black" font-size="16" font-weight="900" fill="#F4D200">P</text>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">Phone Straps</div>
+        <div class="card-desc">Nylon phone lanyard with Pubity branding. Clip attachment, adjustable length.</div>
+        <span class="card-tag">Screen Print</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="loom-shape" viewBox="0 0 90 40" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="15" cy="20" r="12" fill="none" stroke="#F4D200" stroke-width="3"/>
+          <circle cx="45" cy="20" r="12" fill="none" stroke="#F4D200" stroke-width="3"/>
+          <circle cx="75" cy="20" r="12" fill="none" stroke="#F4D200" stroke-width="3"/>
+          <path d="M27,20 Q45,18 63,20" fill="none" stroke="#222" stroke-width="2"/>
+          <text x="45" y="26" text-anchor="middle" font-family="Arial Black" font-size="9" fill="#F4D200">P</text>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">Loom Bands</div>
+        <div class="card-desc">Custom color loom bands kit with Pubity P pattern template. DIY bracelet weaving.</div>
+        <span class="card-tag">Custom Kit</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="airpod-shape" viewBox="0 0 60 75" xmlns="http://www.w3.org/2000/svg">
+          <rect x="12" y="5" width="36" height="60" fill="#222" stroke="#F4D200" stroke-width="1.5" rx="8"/>
+          <rect x="18" y="12" width="24" height="40" fill="#000" stroke="#333" stroke-width="1" rx="4"/>
+          <circle cx="30" cy="48" r="6" fill="#F4D200" opacity="0.7"/>
+          <text x="30" y="35" text-anchor="middle" font-family="Arial Black" font-size="11" fill="#F4D200">P</text>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">AirPod Cases</div>
+        <div class="card-desc">Hard-shell protective AirPod Pro case. Embossed Pubity P, multiple colorways.</div>
+        <span class="card-tag">Embossed</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="badge-shape" viewBox="0 0 75 75" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="37,5 55,15 60,35 50,55 37,65 24,55 14,35 19,15" fill="#F4D200" stroke="#000" stroke-width="1.5"/>
+          <text x="37" y="48" text-anchor="middle" font-family="Arial Black" font-size="28" font-weight="900" fill="#000">P</text>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">Badges / Pins</div>
+        <div class="card-desc">Enamel pin badge featuring Pubity P shield. Gold backing, collectible series.</div>
+        <span class="card-tag">Enamel Pin</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="sweet-shape" viewBox="0 0 70 90" xmlns="http://www.w3.org/2000/svg">
+          <rect x="10" y="10" width="50" height="60" fill="#F4D200" stroke="#000" stroke-width="1.5" rx="2"/>
+          <path d="M12,20 L68,25 L65,60 L15,60 Z" fill="#ffd700" stroke="#000" stroke-width="1"/>
+          <text x="35" y="50" text-anchor="middle" font-family="Arial Black" font-size="18" font-weight="900" fill="#000">P</text>
+          <path d="M15,72 Q35,68 55,72" fill="#F4D200" stroke="#000" stroke-width="1" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">Sweet Wrappers</div>
+        <div class="card-desc">Custom branded sweet / candy with foil wrapper. Pubity P shield label. Yellow and black colourway.</div>
+        <span class="card-tag">Custom Print</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Music &amp; Media</div>
+  <div class="grid">
+
+    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="vinyl-shape" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="46" fill="#111" stroke="#333" stroke-width="1"/>
+          <circle cx="50" cy="50" r="42" fill="none" stroke="#222" stroke-width="1"/>
+          <circle cx="50" cy="50" r="36" fill="none" stroke="#222" stroke-width="1"/>
+          <circle cx="50" cy="50" r="30" fill="none" stroke="#222" stroke-width="1"/>
+          <circle cx="50" cy="50" r="22" fill="#F4D200"/>
+          <text x="50" y="55" text-anchor="middle" font-family="Arial Black" font-size="20" font-weight="900" fill="#000">P</text>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">Vinyl Record</div>
+        <div class="card-desc">Custom-pressed 12" vinyl record. Pubity P label artwork, black pressing, limited run.</div>
+        <span class="card-tag">Limited Edition</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="candle-shape" viewBox="0 0 55 100" xmlns="http://www.w3.org/2000/svg">
+          <rect x="10" y="15" width="35" height="70" fill="#222" stroke="#F4D200" stroke-width="1.5" rx="3"/>
+          <rect x="15" y="20" width="25" height="45" fill="#111" stroke="#333" stroke-width="1"/>
+          <polygon points="27,10 20,15 34,15" fill="#F4D200"/>
+          <line x1="27" y1="10" x2="27" y2="14" stroke="#F4D200" stroke-width="1"/>
+          <text x="27" y="60" text-anchor="middle" font-family="Arial Black" font-size="13" fill="#F4D200">P</text>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">Candle</div>
+        <div class="card-desc">Custom-scented luxury candle in branded packaging. Pubity P logo on container, premium wax.</div>
+        <span class="card-tag">Luxury Goods</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="book-shape" viewBox="0 0 80 100" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10,10 L10,95 Q10,100 15,100 L75,100 Q80,100 80,95 L80,10 Z" fill="#1a1a1a" stroke="#F4D200" stroke-width="1.5"/>
+          <path d="M12,12 L12,93 L78,93 L78,12 Z" fill="#000"/>
+          <text x="40" y="32" text-anchor="middle" font-family="Arial Black" font-size="16" fill="#F4D200">PUBITY</text>
+          <text x="40" y="55" text-anchor="middle" font-family="Arial Black" font-size="24" font-weight="900" fill="#F4D200">P</text>
+          <text x="40" y="78" text-anchor="middle" font-family="Arial" font-size="7" fill="#888">Coffee &amp; Brand</text>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">Coffee Table Book</div>
+        <div class="card-desc">Glossy hardcover photography book. Pubity Group brand story, design, and vision. High-end production and brand approval.</div>
+        <span class="card-tag">Coffee Table</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="bag-shape" viewBox="0 0 95 75" xmlns="http://www.w3.org/2000/svg">
+          <path d="M15,20 L20,70 Q20,75 25,75 L70,75 Q75,75 75,70 L80,20 Z" fill="#1a1a1a" stroke="#F4D200" stroke-width="1.5"/>
+          <path d="M25,20 L25,8 L70,8 L70,20" fill="none" stroke="#F4D200" stroke-width="1.5"/>
+          <ellipse cx="47" cy="8" rx="12" ry="4" fill="#222" stroke="#F4D200" stroke-width="1"/>
+          <text x="47" y="50" text-anchor="middle" font-family="Arial Black" font-size="16" fill="#F4D200">P</text>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">Makeup Bag</div>
+        <div class="card-desc">Neoprene cosmetic travel bag. Screen-printed Pubity P, water-resistant lining.</div>
+        <span class="card-tag">Screen Print</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-visual">
+        <svg class="card-logo" viewBox="0 0 100 100"><polygon points="50,2 90,18 90,70 50,98 10,70 10,18" fill="#F4D200"/><text x="50" y="68" text-anchor="middle" font-family="Arial Black" font-size="52" font-weight="900" fill="#000">P</text></svg>
+        <svg class="event-shape" viewBox="0 0 90 85" xmlns="http://www.w3.org/2000/svg">
+          <rect x="15" y="10" width="60" height="70" fill="#F4D200" stroke="#000" stroke-width="1.5" rx="3"/>
+          <rect x="20" y="15" width="50" height="15" fill="#000"/>
+          <text x="45" y="27" text-anchor="middle" font-family="Arial Black" font-size="11" fill="#F4D200">PUBITY EVENT</text>
+          <line x1="20" y1="40" x2="70" y2="40" stroke="#000" stroke-width="1"/>
+          <line x1="20" y1="50" x2="70" y2="50" stroke="#000" stroke-width="1"/>
+          <line x1="20" y1="60" x2="70" y2="60" stroke="#000" stroke-width="1"/>
+          <text x="45" y="75" text-anchor="middle" font-family="Arial Black" font-size="13" fill="#000">P</text>
+        </svg>
+      </div>
+      <div class="card-info">
+        <div class="card-title">Event Tix</div>
+        <div class="card-desc">Custom event tickets / passes with Pubity P branding. Numbered, perforated for easy tear-off.</div>
+        <span class="card-tag">Print Design</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  Pubity Group — Merchandise Mockup Reference. Design &amp; brand approval.
+</footer>
+
+</body>
+</html>
